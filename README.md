@@ -1,6 +1,24 @@
-# Ziegler Campus Navigator
+<p align="center">
+  <img src="assets/logo.png" alt="Ziegler Campus Navigator" width="128" />
+</p>
 
-Several single-file React drafts of a workplace map for Albert Ziegler GmbH, Werk Giengen. This repository is not a buildable app.
+<h1 align="center">Ziegler Campus Navigator</h1>
+
+<p align="center">Several single-file React drafts of a workplace map for Albert Ziegler GmbH, Werk Giengen. This repository is not a buildable app.</p>
+
+<p align="center">
+  <a href="#readme-en"><img alt="English" src="https://img.shields.io/badge/English-EN-0F766E?style=for-the-badge" /></a>
+  <a href="#readme-de"><img alt="Deutsch" src="https://img.shields.io/badge/Deutsch-DE-0F766E?style=for-the-badge" /></a>
+  <a href="#readme-zh"><img alt="中文" src="https://img.shields.io/badge/%E4%B8%AD%E6%96%87-ZH-0F766E?style=for-the-badge" /></a>
+</p>
+
+<p align="center">
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-JSX-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+  <img alt="version" src="https://img.shields.io/badge/version-drafts-0F172A?style=flat-square" />
+  <img alt="status" src="https://img.shields.io/badge/status-prototype-0369A1?style=flat-square" />
+</p>
+
+<a id="readme-en"></a>
 
 ## English
 
@@ -65,6 +83,8 @@ To try `ds.jsx`, put that file in a React application as the default export’s 
 - No server, account system, or Fluid/Loop sync implementation is included beyond the client behavior named above.
 - No `LICENSE` file is present. The absence of a license file is not a grant of rights.
 
+<a id="readme-de"></a>
+
 ## Deutsch
 
 ### Überblick
@@ -127,6 +147,8 @@ Für `ds.jsx` die Datei in eine React-Anwendung als Modul des Default-Exports le
 - `ds.jsx` ist die Datei, die zur alten Beschreibung passt: dreisprachige Oberfläche, Design, Undo mit 50 Schritten, optionale Teams-Initialisierung, JSON/CSV und `?b=`. Die anderen Dateien sind eigene Entwürfe, einschließlich Ideen (Buchung, Loop-Zwischenablage, BroadcastChannel), die nicht in jeder Datei stecken.
 - Ein Server, Benutzerkonten oder eine Fluid/Loop-Synchronisation sind über das genannte Client-Verhalten hinaus nicht enthalten.
 - Eine `LICENSE`-Datei fehlt. Das Fehlen der Datei ist keine Rechteeinräumung.
+
+<a id="readme-zh"></a>
 
 ## 中文
 
